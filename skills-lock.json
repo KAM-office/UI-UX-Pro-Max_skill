@@ -5,6 +5,12 @@
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",
       "computedHash": "0a413bf988d06481f69bb81df2070741c3ba12dd9f1be2706d57f259c905992d"
+    },
+    "sleek-design-mobile-apps": {
+      "source": "sleekdotdesign/agent-skills",
+      "sourceType": "github",
+      "skill": "design-mobile-apps",
+      "computedHash": "f6cbca87c872282595bdfd3297f1960cf167f80457c2ba636f5154687f23cd3e"
     }
   }
 }
